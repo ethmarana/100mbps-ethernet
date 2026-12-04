@@ -8,7 +8,9 @@ In Vivado XSim, cut-through reduced TX start latency from **121.10 µs to 60 ns*
 
 ## Datapath
 
-![Block Diagram](TX/TX_Diagram.svg)
+<p align="center">
+  <img src="TX/TX_Diagram.svg" alt="Ethernet TX datapath" width="400">
+</p>
 
 [`txtop.sv`](TX/txtop.sv) connects the input FIFO, TX controller, CRC-32 generator, and RMII serializer.
 
