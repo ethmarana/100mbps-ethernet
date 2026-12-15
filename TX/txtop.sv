@@ -9,7 +9,7 @@ module txtop #(
     //16 bytes of the frame to be loaded before thresholding, and so on
     parameter int CUT_THROUGH = 1,
     parameter int START_THRESHOLD = 1
-); (
+) (
     input logic clk,
     input logic reset, 
 
