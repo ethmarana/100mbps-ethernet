@@ -8,7 +8,7 @@ In Vivado XSim, cut-through reduced TX start latency from **121.10 µs to 60 ns*
 
 ## Hardware Demo
 
-Zybo FPGA Ethernet transmitter with an external LAN8720 RMII PHY and a Wireshark capture on the host.
+Demo on a Zybo with an external LAN8720 RMII PHY handwired, sniffing packets with Wireshark on the host (click thumbnail for youtube demo).
 
 [![Watch the Ethernet TX demo](https://i.ytimg.com/vi/3PkY-F2_sNk/hqdefault.jpg)](https://youtu.be/3PkY-F2_sNk?si=FeAXSEnPDgTtpT5O)
 
