@@ -25,3 +25,12 @@ set_property -dict {PACKAGE_PIN V20 IOSTANDARD LVCMOS33} \
 # BTN0 -> active-high reset
 set_property -dict {PACKAGE_PIN R18 IOSTANDARD LVCMOS33} \
     [get_ports reset]
+
+# SW0 high enables periodic transmission
+set_property -dict {PACKAGE_PIN G15 IOSTANDARD LVCMOS33} [get_ports tx_run]
+
+# SW0, RMII heartbeat, run enabled, TX activity
+set_property -dict {PACKAGE_PIN M14 IOSTANDARD LVCMOS33} [get_ports {led[0]}]
+set_property -dict {PACKAGE_PIN M15 IOSTANDARD LVCMOS33} [get_ports {led[1]}]
+set_property -dict {PACKAGE_PIN G14 IOSTANDARD LVCMOS33} [get_ports {led[2]}]
+set_property -dict {PACKAGE_PIN D18 IOSTANDARD LVCMOS33} [get_ports {led[3]}]
