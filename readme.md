@@ -6,6 +6,12 @@ The `CUT_THROUGH` parameter selects store-and-forward (`0`) or cut-through (`1`)
 
 In Vivado XSim, cut-through reduced TX start latency from **121.10 µs to 60 ns** for a 1,514-byte input frame with a one-byte start threshold.
 
+## Hardware Demo
+
+Zybo FPGA Ethernet transmitter with an external LAN8720 RMII PHY and a Wireshark capture on the host.
+
+[![Watch the Ethernet TX demo](https://i.ytimg.com/vi/3PkY-F2_sNk/hqdefault.jpg)](https://youtu.be/3PkY-F2_sNk?si=FeAXSEnPDgTtpT5O)
+
 ## Datapath
 
 <p align="center">
